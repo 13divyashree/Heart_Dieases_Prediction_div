@@ -12,7 +12,7 @@ with st.sidebar:
 
 df = pd.read_csv('Cleaned_df.csv')
 
-with open('Log_model.joblib','rb') as file:
+with open('log_model.joblib','rb') as file:
     model = joblib.load(file)
 
 #input fields
